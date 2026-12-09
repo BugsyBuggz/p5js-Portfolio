@@ -56,7 +56,8 @@ img {
 }
 
 .Readability{
-  font-family: Merriweather;
-  font-weight: 100px;
+  font-family: sans-serif;
+  font-weight: 50px;
+  font-size: large;
   font-style: normal;
 }
