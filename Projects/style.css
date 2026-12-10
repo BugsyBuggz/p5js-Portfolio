@@ -34,10 +34,8 @@ a {
   text-align: center;
   margin-left: 20px;
   margin-right: 20px;
-}
-
-a {
   color: white;
+  text-decoration: none;
 }
 
 a:hover {
@@ -52,5 +50,9 @@ img {
 }
 
 .topnav a:hover {
+  color: rgb(43, 168, 128);
+}
+
+.Digital a:hover {
   color: rgb(43, 168, 128);
 }
