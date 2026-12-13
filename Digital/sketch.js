@@ -1,24 +1,16 @@
-let c1; 
-let c2; 
-let c3;
-
+let img1;
+let img2;
 let canvas;
 
-function setup() {
-  canvas = createCanvas(400, 400);
-  canvas.parent("sketch-holder");
-  
-  // Pink
-  c1 = color(255, 0, 190);
-
-  // Orange
-  c2 = color(255,150,0);
-
-  // Yellow
-  c3 = color(255,210,0);
+async function setup() {
+  canvas = createCanvas(799,533);
+  canvas.parent("sketch-holder")
+  img1 = await loadImage("Assets/RWSRecord.jpg");
+  //img2 = await loadImage("Assets/LB Logo.png")
 }
 
 function draw() {
-  // Fills the background with the color yellow
-  background(140, 237, 237);
+  background(255);
+  image(img1,0,0,799,533);
+  //image(img2,400,0,200,200);
 }
